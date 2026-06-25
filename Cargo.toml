@@ -1,0 +1,10 @@
+[package]
+name = "genz-lang"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+#We'll use this for better error handling
+anyhow= "1.0"
+# For colored output (optional but fun)
+colored= "2.0"
