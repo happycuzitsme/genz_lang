@@ -5,7 +5,7 @@ pub enum Token {
     Bruh, //print
     Sus, //if
     Cap, // else
-    Rizz. //while
+    Rizz, //while
     Fr, //true
     NoCap, //false
     Lit, //return
@@ -19,6 +19,12 @@ pub enum Token {
     EqualsEquals,
     NotEquals,
     Semicolon,
+    Plus,
+    Minus,
+    Star,
+    Slash,
+    LessThan,
+    GreaterThan,
 
     //Literal
     Identifier(String),
